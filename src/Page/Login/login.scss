@@ -1,0 +1,55 @@
+.from_login {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  text-align: center;
+
+  .title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #0d6efd;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    input,
+    button {
+      width: 100%; // đảm bảo chiều rộng bằng nhau
+      padding: 0.75rem 1rem;
+      font-size: 1rem;
+      border-radius: 8px;
+      box-sizing: border-box;
+    }
+
+    input {
+      border: 1px solid #ccc;
+      transition: all 0.3s ease;
+
+      &:focus {
+        border-color: #0d6efd;
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.2);
+      }
+    }
+
+    button {
+      background-color: #0d6efd;
+      color: white;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+
+      &:hover {
+        background-color: #0056d2;
+      }
+    }
+  }
+}
