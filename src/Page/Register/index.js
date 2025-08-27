@@ -51,7 +51,7 @@ function Resgister() {
           <div>
             <input type='password' placeholder='Nhập mật khẩu' required />
           </div>
-          <button type='submit'>Dắng Ký</button>
+          <button type='submit'>Dăng Ký</button>
         </form>
       </div>
     </>
